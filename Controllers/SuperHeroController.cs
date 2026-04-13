@@ -62,5 +62,19 @@ namespace SuperHeroAPI_DotNet8.Controllers
 
             return Ok(await _context.SuperHeroes.ToListAsync());
         }
+
+        [HttpDelete]
+        public async Task<ActionResult<List<SuperHero>>> DeleteHero(int id)
+        {
+            var dbHero = await _context.SuperHeroes.FindAsync(id);
+            if (dbHero is null)
+                return NotFound("Hero not found.");
+
+          _context.SuperHeroes.Remove(dbHero);
+
+            await _context.SaveChangesAsync();
+
+            return Ok(await _context.SuperHeroes.ToListAsync());
+        }
     }
 }
