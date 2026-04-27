@@ -1,4 +1,4 @@
-﻿namespace SuperHeroAPI_DotNet8.Entities
+﻿namespace super_hero_api.Entities
 {
     public class SuperHero
     {

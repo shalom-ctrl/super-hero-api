@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace SuperHeroAPI_DotNet8.Controllers
+namespace super_hero_api.Controllers
 {
     [ApiController]
     [Route("[controller]")]

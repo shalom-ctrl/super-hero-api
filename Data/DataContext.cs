@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using SuperHeroAPI_DotNet8.Entities;
+using super_hero_api.Entities;
 
-namespace SuperHeroAPI_DotNet8.Data
+namespace super_hero_api.Data
 {
     public class DataContext : DbContext
     {

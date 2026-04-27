@@ -2,10 +2,10 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using SuperHeroAPI_DotNet8.Data;
-using SuperHeroAPI_DotNet8.Entities;
+using super_hero_api.Data;
+using super_hero_api.Entities;
 
-namespace SuperHeroAPI_DotNet8.Controllers
+namespace super_hero_api.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]

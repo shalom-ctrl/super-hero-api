@@ -3,11 +3,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using SuperHeroAPI_DotNet8.Data;
+using super_hero_api.Data;
 
 #nullable disable
 
-namespace SuperHeroAPI_DotNet8.Migrations
+namespace super_hero_api.Migrations
 {
     [DbContext(typeof(DataContext))]
     partial class DataContextModelSnapshot : ModelSnapshot
@@ -21,7 +21,7 @@ namespace SuperHeroAPI_DotNet8.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("SuperHeroAPI_DotNet8.Entities.SuperHero", b =>
+            modelBuilder.Entity("super_hero_api.Entities.SuperHero", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()

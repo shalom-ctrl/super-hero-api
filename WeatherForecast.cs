@@ -1,4 +1,4 @@
-namespace SuperHeroAPI_DotNet8
+namespace super_hero_api
 {
     public class WeatherForecast
     {

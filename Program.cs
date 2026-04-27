@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using SuperHeroAPI_DotNet8.Data;
+using super_hero_api.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
